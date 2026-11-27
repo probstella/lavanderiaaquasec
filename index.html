@@ -3,120 +3,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lavanderia Aquasec</title>
+    <title>Lavanderia Aquasec | Lavanderia e Tinturaria no Cambuci, São Paulo</title>
+    <meta name="description" content="Lavanderia de família para famílias desde 2002. Lavagem a seco, lavagem e passadoria, edredons e delivery no Cambuci, São Paulo.">
+    <meta name="theme-color" content="#a44ca4">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <div class="logo-container">
-            <img src="logoaquasec (5).png" alt="Logo da Lavanderia Aquasec - Lavanderia e Tinturaria Profissional" class="logo">
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+    <header class="site-header" id="topo">
+        <div class="wrap header-inner">
+            <a href="#topo" class="brand" aria-label="Lavanderia Aquasec, voltar ao início">
+                <img src="logoaquasec (5).png" alt="Logo da Lavanderia Aquasec - Lavanderia e Tinturaria Profissional" class="logo">
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+            </button>
+
+            <nav class="nav" id="nav" aria-label="Menu de navegação">
+                <ul>
+                    <li><a href="#services" class="nav-link">Serviços</a></li>
+                    <li><a href="#delivery" class="nav-link">Delivery</a></li>
+                    <li><a href="#contact" class="nav-link">Contato e localização</a></li>
+                    <li>
+                        <a class="btn btn-primary btn-sm" href="https://wa.me/5511987747040?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Aquasec%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            WhatsApp
+                        </a>
+                    </li>
+                </ul>
+            </nav>
         </div>
-        <nav class="services-container" role="navigation" aria-label="Menu de Navegação">
-            <ul class="services">
-                <li><a href="#delivery" class="cta-button" aria-label="Ir para o serviço de delivery">Delivery</a></li>
-                <li><a href="#contact" class="cta-button" aria-label="Ir para a seção de contato e localização">Contato e Localização</a></li>
-            </ul>
-        </nav>
     </header>
-    <section class="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1>Cuidando das roupas da sua família desde 2002. Lavanderia de família para famílias.</h1>
-                <p>Oferecemos serviços de lavagem profissional para cuidar das suas roupas com carinho e eficiência.</p>
-                <a href="#services" class="cta-button">Conheça Nossos Serviços</a>
+
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="bolhas" id="bolhas" aria-hidden="true"></div>
+
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <h1>Cuidando das roupas da sua família desde 2002. Lavanderia de família para famílias.</h1>
+                    <p>Oferecemos serviços de lavagem profissional para cuidar das suas roupas com carinho e eficiência.</p>
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-primary">Conheça nossos serviços</a>
+                        <a href="#contact" class="btn btn-ghost">Como chegar</a>
+                    </div>
+                    <p class="hero-hint">Dica: estoure as bolhas. 🫧</p>
+                </div>
+
+                <div class="hero-art">
+                    <img src="pngegg.png" alt="Mulher segurando um balde de roupas">
+                </div>
             </div>
-            <div class="hero-image">
-                <img src="pngegg.png" alt="Mulher segurando um balde de roupas">
+
+            <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,50 C240,95 480,95 720,55 C960,15 1200,15 1440,50 L1440,90 L0,90 Z"/>
+            </svg>
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section id="services" class="section" aria-labelledby="services-heading">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="services-heading">Cuidado para cada peça</h2>
+                    <p>Da camisa do dia a dia ao edredom da cama de casal.</p>
+                </div>
+
+                <div class="tiles">
+                    <article class="tile tile-gelo">
+                        <img src="shirt (1).png" alt="" class="tile-icon" width="72" height="72">
+                        <h3>Lavagem a Seco</h3>
+                        <p>Cuidamos das suas roupas delicadas com nossa lavagem a seco profissional.</p>
+                    </article>
+
+                    <article class="tile tile-lilas">
+                        <img src="iron.png" alt="" class="tile-icon" width="72" height="72">
+                        <h3>Lavagem e Passadoria</h3>
+                        <p>Lavamos e passamos suas roupas, deixando-as prontas para uso.</p>
+                    </article>
+
+                    <article class="tile tile-branco">
+                        <img src="laundry-basket.png" alt="" class="tile-icon" width="72" height="72">
+                        <h3>Lavagem de Edredons</h3>
+                        <p>Limpeza profunda de edredons e cobertores de todos os tamanhos.</p>
+                    </article>
+                </div>
+
+                <!-- DELIVERY -->
+                <div class="delivery" id="delivery">
+                    <div class="delivery-main">
+                        <img src="truck (1).png" alt="" class="delivery-icon" width="72" height="72">
+                        <h3>Delivery</h3>
+                        <p>Coletamos e entregamos na sua residência. Entre em contato para mais informações.</p>
+                        <a class="btn btn-light" href="https://wa.me/5511987747040?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Aquasec%20e%20gostaria%20de%20pedir%20uma%20coleta%20(delivery)." target="_blank" rel="noopener">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            Pedir coleta
+                        </a>
+                    </div>
+
+                    <ol class="steps">
+                        <li><strong>Você chama</strong><span>Mande uma mensagem pelo WhatsApp.</span></li>
+                        <li><strong>Coletamos</strong><span>Buscamos as peças na sua residência.</span></li>
+                        <li><strong>Entregamos</strong><span>Suas roupas voltam limpas e prontas.</span></li>
+                    </ol>
+                </div>
             </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contact" class="section section-gelo" aria-labelledby="contact-heading">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="contact-heading">Fale com a gente</h2>
+                    <p>Estamos no Cambuci, em São Paulo.</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.127488086871!2d-46.625668499999996!3d-23.5638643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce590cb57998e9%3A0x8524da6615aa2eab!2sR.%20Joaquim%20Piza%2C%2049%20-%20Cambuci%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001528-010!5e0!3m2!1spt-BR!2sbr!4v1740165808514!5m2!1spt-BR!2sbr"
+                            width="100%" height="100%" style="border:0;"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            title="Mapa da localização da Lavanderia Aquasec, no bairro Cambuci, São Paulo."></iframe>
+                    </div>
+
+                    <div class="info">
+                        <p class="status" id="status" data-estado="info"><i aria-hidden="true"></i><span id="status-texto">Segunda a sexta, das 8h às 18h</span></p>
+
+                        <ul class="info-list">
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                <div><span>E-mail</span><a href="mailto:contato@aquasec.com.br">contato@aquasec.com.br</a></div>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                <div><span>WhatsApp e telefone</span><a href="tel:+5511987747040">11 98774-7040</a></div>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                <div><span>Atendimento</span>Segunda a sexta, das 8h às 18h</div>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <div><span>Endereço</span>R. Joaquim Piza, 49 - Cambuci, São Paulo - SP, 01528-010</div>
+                            </li>
+                        </ul>
+
+                        <fieldset class="builder">
+                            <legend>O que você precisa?</legend>
+                            <div class="chips">
+                                <label class="chip"><input type="checkbox" value="Lavagem a seco"><span>Lavagem a seco</span></label>
+                                <label class="chip"><input type="checkbox" value="Lavagem e passadoria"><span>Lavagem e passadoria</span></label>
+                                <label class="chip"><input type="checkbox" value="Edredons e cobertores"><span>Edredons</span></label>
+                                <label class="chip"><input type="checkbox" value="Delivery (coleta e entrega)"><span>Delivery</span></label>
+                            </div>
+                            <a class="btn btn-primary" id="zap" href="https://wa.me/5511987747040?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Aquasec%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+                                Pedir orçamento no WhatsApp
+                            </a>
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; <span id="ano">2025</span> Aquasec Lavanderia e Tinturaria. Todos os direitos reservados.</p>
         </div>
-    </section>
-    <div class="bolhas">
-        <div class="bolha"></div>
-        <div class="bolha"></div>
-        <div class="bolha"></div>
-        <div class="bolha"></div>
-        <div class="bolha"></div>
-    </div>
-    <div class="container">
-        <section id="services" aria-labelledby="services-heading">
-          <div class="service-grid">
-            <div class="service-item">
-              <img src="shirt (1).png" alt="Lavagem a Seco" class="service-icon">
-              <h3>Lavagem a Seco</h3>
-              <p>Cuidamos das suas roupas delicadas com nossa lavagem a seco profissional.</p>
-            </div>
-            <div class="service-item">
-              <img src="iron.png" alt="Lavagem e Passadoria" class="service-icon">
-              <h3>Lavagem e Passadoria</h3>
-              <p>Lavamos e passamos suas roupas, deixando-as prontas para uso.</p>
-            </div>
-            <div class="service-item">
-              <img src="laundry-basket.png" alt="Lavagem de Edredons" class="service-icon">
-              <h3>Lavagem de Edredons</h3>
-              <p>Limpeza profunda de edredons e cobertores de todos os tamanhos.</p>
-            </div>
-            <div class="service-item" id="delivery">
-              <img src="truck (1).png" alt="Delivery" class="service-icon">
-              <h3>Delivery</h3>
-              <p>Coletamos e entregamos na sua residência. Entre em contato para mais informações.</p>
-            </div>
-          </div>
-        </section>
-      </div>
-        <section id="contact" aria-labelledby="contact-heading">
-            <div class="map-info-box">
-                <!-- Mapa com a localização da lavanderia -->
-                <div class="map-container">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.127488086871!2d-46.625668499999996!3d-23.5638643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce590cb57998e9%3A0x8524da6615aa2eab!2sR.%20Joaquim%20Piza%2C%2049%20-%20Cambuci%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001528-010!5e0!3m2!1spt-BR!2sbr!4v1740165808514!5m2!1spt-BR!2sbr"
-                        width="100%" height="300" style="border:0;" 
-                        allowfullscreen="" loading="lazy"
-                        aria-label="Mapa da localização da lavanderia Aquasec, no bairro Cambuci, São Paulo.">
-                    </iframe>
-                </div>
-                <!-- Caixa de informações -->
-                <div class="info-box">
-                    <h2>Informações</h2>
-                    <p>E-mail: contato@aquasec.com.br</p>
-                    <p>Whatsapp e telefone: 11 98774-7040</p>
-                    <p>Atendemos de segunda a sexta, das 8h às 18h.</p>
-                </div>
-            </div>
-        </section>
-    </div>
-    <footer>
-        <p>&copy; 2025 Aquasec Lavanderia e Tinturaria. Todos os direitos reservados.</p>
     </footer>
-    <!-- Botão "Voltar ao Topo" -->
-    <button id="back-to-top" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Scroll suave para links internos
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    const targetElement = document.querySelector(this.getAttribute('href'));
-                    if (targetElement) {
-                        const offset = this.getAttribute('href') === "#service2" ? 190 : 40;
-                        window.scrollTo({
-                            top: targetElement.offsetTop - offset,
-                            behavior: 'smooth'
-                        });
-                    }
-                });
-            });
-            // Botão "Voltar ao Topo"
-            const backToTopButton = document.getElementById("back-to-top");
-            window.onscroll = function() {
-                if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-                    backToTopButton.style.display = "block";
-                } else {
-                    backToTopButton.style.display = "none";
-                }
-            };
-            backToTopButton.onclick = function() {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            };
-        });
-    </script>
+
+    <button id="back-to-top" type="button" title="Voltar ao topo" aria-label="Voltar ao topo">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+    </button>
+
+    <!--
+      Acessibilidade em Libras (VLibras): o README cita acessibilidade para surdos,
+      mas não encontrei esse recurso no código. Se quiser ativar, remova os
+      comentários do bloco abaixo.
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+    -->
+
+    <script src="script.js"></script>
 </body>
 </html>
