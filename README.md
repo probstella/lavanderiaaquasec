@@ -74,7 +74,7 @@ lavanderiaaquasec/
 
 🎬 Demonstração
 
-[▶️ Ver vídeo da navegação (bolhas, menu e orçamento)](demo.mp4)
+[▶️ Ver vídeo da navegação (bolhas, menu e orçamento)](https://probstella.github.io/lavanderiaaquasec/demo.mp4)
 
 ---
 
